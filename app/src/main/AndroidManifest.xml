@@ -12,11 +12,20 @@
         android:theme="@style/Theme.CRUDRetrofitApp"
         android:usesCleartextTraffic="true">
 
+        <activity android:name=".MainActivity" />
         <activity android:name=".activities.EditActivity" />
         <activity android:name=".activities.CreateActivity" />
         <activity android:name=".activities.DetailActivity" />
+
+        <!-- 👇 Aquí tu nueva Activity -->
+        <activity android:name=".AlumnoActivity" />
+        <activity android:name=".activities.CreateAlumnoActivity" />
+        <activity android:name=".activities.DetailAlumnoActivity" />
+        <activity android:name=".activities.EditAlumnoActivity" />
+
+
         <activity
-            android:name=".MainActivity"
+            android:name=".MenuActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -25,4 +34,5 @@
         </activity>
 
     </application>
+
 </manifest>
